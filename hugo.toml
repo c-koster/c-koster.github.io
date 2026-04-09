@@ -1,0 +1,16 @@
+baseurl = "https://www.cultonkoster.com/"
+defaultContentLanguage = "en"
+languageCode = "en"
+title = "Culton Koster"
+theme = "dream"
+
+[params]
+author = "Culton Koster"
+description = "I'm a researcher engaged in recommender systems and human behavioral research."
+avatar = "/images/bagel-portrait.jpg"
+headerTitle = "Culton Koster"
+motto = "CS + Psychology @ Middlebury"
+siteStartYear = 2021
+lightTheme = "emerald"
+darkTheme = "forest"
+googleTagManagerID = "GTM-TVKNWC6"
