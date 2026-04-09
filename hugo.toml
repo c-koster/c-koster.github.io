@@ -10,7 +10,11 @@ description = "I'm a researcher engaged in recommender systems and human behavio
 avatar = "/images/bagel-portrait.jpg"
 headerTitle = "Culton Koster"
 motto = "CS + Psychology @ Middlebury"
-siteStartYear = 2021
+siteStartYear = 2026
 lightTheme = "emerald"
 darkTheme = "forest"
 googleTagManagerID = "GTM-TVKNWC6"
+reorderNavItems = ["about", "search", "rss", "posts", "categories"]
+
+[params.navItems]
+github = { href = "https://github.com/c-koster", target = "_blank", icon = "logo-github", title = "GitHub" }
