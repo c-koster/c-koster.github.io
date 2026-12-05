@@ -3,6 +3,7 @@ title: "MiddMood"
 date: 2021-05-01
 cover: /images/middmood-logo.jpg
 categories: ["projects"]
+draft: true
 ---
 
 hi 

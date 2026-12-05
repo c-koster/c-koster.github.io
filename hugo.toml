@@ -7,14 +7,15 @@ theme = "dream"
 [params]
 author = "Culton Koster"
 description = "I'm a researcher engaged in recommender systems and human behavioral research."
-avatar = "/images/bagel-portrait.jpg"
+avatar = "/images/headshot-square.jpg"
 headerTitle = "Culton Koster"
-motto = "CS + Psychology @ Middlebury"
+motto = "Building systems to augment and model human decision making"
 siteStartYear = 2026
 lightTheme = "emerald"
 darkTheme = "forest"
 googleTagManagerID = "GTM-TVKNWC6"
-reorderNavItems = ["about", "search", "rss", "posts", "categories"]
+zenMode = true
+reorderNavItems = ["about", "search", "rss", "posts"]
 
 [params.navItems]
 github = { href = "https://github.com/c-koster", target = "_blank", icon = "logo-github", title = "GitHub" }

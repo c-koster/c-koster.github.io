@@ -3,6 +3,7 @@ title: "TEMPO Lights-Feedback Research"
 date: 2020-09-01
 cover: /images/poster.jpg
 categories: ["research"]
+draft: true
 ---
 
 hello world 
